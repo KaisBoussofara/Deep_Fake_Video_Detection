@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Scan & Detect Deepfake Videos</title>
+    <link href="{{ url_for('static', filename='style.css') }}" rel="stylesheet">
+    <style>
+        .red-text {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+
+<div class="container">
+    <br>
+    <br>
+    <br>
+    <br>
+    <h1>Scan & Detect <span class="red-text">Deepfake</span> Video</h1>
+    <p>Scan a suspicious video to find out if it’s synthetically manipulated</p>
+    <p>Please upload video to predict whether it's fake or real using the button below.</p>
+    <form action="{{url_for('upload')}}" enctype="multipart/form-data" method="POST">
+        <input accept=".mp4" id="video-input" name="video" type="file">
+        <div class="button-wrapper">
+            <input id="submit-btn" type="submit"  value="Predict Authenticity">
+        </div>
+
+    </form>
+</div>
+</body>
+</html>
