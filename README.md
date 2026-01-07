@@ -1,4 +1,4 @@
-Deep Fake Video Detection with PyTorch & BlazeFace
+Deep Fake Video Detection
 Overview
 
 This project implements an end-to-end system for Deep Fake Video Detection using PyTorch for learning and BlazeFace for fast face localization and cropping.
